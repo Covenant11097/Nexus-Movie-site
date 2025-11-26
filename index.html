@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nexus Movie Site</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    </head>
+
+<body>
+
+    <header class="topnav">
+        <div class="brand">
+            <a class="logo" href="#">Nexus <span class="accent">Movies</span></a>
+        </div>
+
+        <form role="search" id="form" class="search-container" action="">
+            <input type="search" id="query" name="q" placeholder="Search movies, actors, genres..." aria-label="Search movies">
+            <button class="search-btn" type="submit">Search</button>
+        </form>
+    </header>
+
+    <main class="container">
+        <section id="section" aria-live="polite">
+            <!-- Movie cards will be injected here by script.js -->
+        </section>
+
+        <div id="empty" class="empty">No results yet. Try searching for "Inception" or "Avengers".</div>
+    </main>
+
+    <footer class="site-footer">
+        <small>Powered by The Movie Database (TMDB)</small>
+    </footer>
+
+    <!-- Trailer modal -->
+    <div id="modal" class="modal" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-label="Trailer dialog">
+            <button id="modal-close" class="modal-close" aria-label="Close trailer">×</button>
+            <div id="modal-body" class="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
